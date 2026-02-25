@@ -10,6 +10,7 @@ use App\Service\UserService;
 use App\Repository\UserRepository;
 use App\Repository\BookRepository;
 use App\Repository\AccessPermissionRepository;
+use Config\Database;
 
 class UserController extends Controller
 {
@@ -17,7 +18,7 @@ class UserController extends Controller
 
     public function __construct()
     {
-        $pdo = \Database::getConnection();
+        $pdo = Database::getConnection();
         $userRepo = new UserRepository($pdo);
         $bookRepo = new BookRepository($pdo);
         $accessRepo = new AccessPermissionRepository($pdo);

@@ -2,6 +2,11 @@
 
 declare(strict_types=1);
 
+namespace Config;
+
+use PDO;
+use PDOException;
+
 class Database
 {
     private static ?PDO $pdo = null;

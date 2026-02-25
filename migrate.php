@@ -1,6 +1,8 @@
 <?php
 require_once __DIR__ . '/config/database.php';
 
+use Config\Database;
+
 $pdo = Database::getConnection();
 
 $pdo->exec("

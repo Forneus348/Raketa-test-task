@@ -9,6 +9,7 @@ use App\Core\Controller;
 use App\Service\BookService;
 use App\Repository\BookRepository;
 use App\Repository\AccessPermissionRepository;
+use Config\Database;
 
 class BookController extends Controller
 {
@@ -16,7 +17,7 @@ class BookController extends Controller
 
     public function __construct()
     {
-        $pdo = \Database::getConnection();
+        $pdo = Database::getConnection();
         $bookRepo = new BookRepository($pdo);
         $accessRepo = new AccessPermissionRepository($pdo);
         $this->bookService = new BookService($bookRepo, $accessRepo);

@@ -69,6 +69,7 @@ class ComposerStaticInit4f2500ff005caeaac7c8d92a4127bd39
         ),
         'C' =>
         array (
+            'Config\\' => 7,
             'Composer\\XdebugHandler\\' => 23,
             'Composer\\Semver\\' => 16,
             'Composer\\Pcre\\' => 14,
@@ -204,6 +205,10 @@ class ComposerStaticInit4f2500ff005caeaac7c8d92a4127bd39
         'Evenement\\' =>
         array (
             0 => __DIR__ . '/..' . '/evenement/evenement/src',
+        ),
+        'Config\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/config',
         ),
         'Composer\\XdebugHandler\\' =>
         array (

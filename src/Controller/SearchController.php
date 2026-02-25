@@ -8,6 +8,7 @@ use App\Core\Request;
 use App\Core\Controller;
 use App\Service\SearchService;
 use App\Repository\BookRepository;
+use Config\Database;
 
 class SearchController extends Controller
 {
@@ -15,7 +16,7 @@ class SearchController extends Controller
 
     public function __construct()
     {
-        $pdo = \Database::getConnection();
+        $pdo = Database::getConnection();
         $bookRepo = new BookRepository($pdo);
         $this->searchService = new SearchService($bookRepo);
     }

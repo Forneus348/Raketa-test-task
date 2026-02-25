@@ -8,8 +8,7 @@ use App\Core\Request;
 use App\Core\Controller;
 use App\Service\AuthService;
 use App\Repository\UserRepository;
-use App\Repository\AccessPermissionRepository; // если нужен
-use App\Repository\BookRepository; // если нужен
+use Config\Database;
 
 class AuthController extends Controller
 {
@@ -17,7 +16,7 @@ class AuthController extends Controller
 
     public function __construct()
     {
-        $pdo = \Database::getConnection();
+        $pdo = Database::getConnection();
         $userRepo = new UserRepository($pdo);
         $this->authService = new AuthService($userRepo);
     }
